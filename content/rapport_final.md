@@ -39,7 +39,7 @@ L’ensemble du projet s’articule en trois étapes principales :
 
 Les principales sources de données utilisées pour ce travail sont les suivantes.
 
-<div style="font-size: 10px;">
+<div style="font-size: 8px; text-align: center;">
 
 | Données | Nom de la couche | Fournisseur | Type | Lien de téléchargement | Date de téléchargement | Système de coordonnées | Rôle dans l'analyse |
 |---|---|---|---|---|---|---|---|
@@ -67,7 +67,7 @@ Comme expliqué plus en détail dans le notebook maître (chapitre 4), l’ensem
   <img src="img/schema_pretraitements.png" width="750">
 </div>
 
-<div>
+<div style="text-align: center;">
   <p><em>Figure 2 : schéma de la chaîne de pré-traitement des géodonnées</em></p>
 </div>
 
@@ -77,7 +77,7 @@ Comme expliqué plus en détail dans le notebook maître (chapitre 4), l’ensem
 
 L'objectif était d'analyser la relation entre la distance par rapport au centre-ville de Lugano et la densité des bâtiments. Pour ce faire, deux modèles ont été testés : un modèle de *régression linéaire* et un modèle *Random Forest*. L'échantillon de test retenu comprend 318 cellules, soit 20 % des observations. Les résultats des deux modèles sont les suivants :
 
-<div style="font-size: 11px;">
+<div style="font-size: 11px; text-align: center;">
 
 |  | Régression linéaire | *Random Forest* |
 |---|---|---|
@@ -93,7 +93,7 @@ Sur la base de ces résultats, le modèle de **régression linéaire** a été r
 
 ### 3.2. Répartition spatiale des résidus
 
-<div style="font-size: 11px;">
+<div style="font-size: 11px; text-align: center;">
 
 |  | (bâtiments/km²) |
 |---|---|
@@ -121,7 +121,7 @@ Les prédictions ont été calculées pour l’ensemble des 1586 cellules de la 
   <p><em>Figure 4 : densité prédite des bâtiments</em></p>
 </div>
 
-<div style="font-size: 11px;">
+<div style="font-size: 11px; text-align: center;">
 
 |  | (bâtiments/km²) |
 |---|---|
