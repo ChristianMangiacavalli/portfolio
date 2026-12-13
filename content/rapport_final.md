@@ -39,7 +39,7 @@ L’ensemble du projet s’articule en trois étapes principales :
 
 Les principales sources de données utilisées pour ce travail sont les suivantes.
 
-<div style="font-size: 11px;">
+<div style="font-size: 10px;">
 
 | Données | Nom de la couche | Fournisseur | Type | Lien de téléchargement | Date de téléchargement | Système de coordonnées | Rôle dans l'analyse |
 |---|---|---|---|---|---|---|---|
@@ -65,9 +65,11 @@ Comme expliqué plus en détail dans le notebook maître (chapitre 4), l’ensem
 
 <div style="background-color: white; padding: 10px;">
   <img src="img/schema_pretraitements.png" width="750">
-  <p><em>Figure 2 : schéma de la chaîne de pré-traitement des géodonnées</em></p>
 </div>
 
+<div>
+  <p><em>Figure 2 : schéma de la chaîne de pré-traitement des géodonnées</em></p>
+</div>
 
 ## 3. Résultats
 
