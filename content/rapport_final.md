@@ -1,5 +1,5 @@
 # **Rapport final**
-
+---
 ## **Analyse spatiale de la densité des bâtiments à Lugano**
 
 *Auteur :* Christian Mangiacavalli
@@ -142,6 +142,12 @@ Sur la base des éléments exposés dans le présent rapport et dans le notebook
 Malgré cela, on peut toutefois affirmer avec certitude que le modèle met en évidence une tendance générale dans la répartition spatiale des bâtiments à Lugano, avec une densité globalement plus élevée vers le centre-ville (*Piazza della Riforma*).
 
 ## 5. Données et métadonnées
+
+L'ensemble des fichiers nécessaires à la reproduction de l'analyse est disponible dans le dossier ZIP *proj_mangiacavalli_christian.zip* téléchargeable via le lien suivant :
+
+[ Télécharger le dossier complet du projet (OneDrive) ](https://unils-my.sharepoint.com/:u:/r/personal/christian_mangiacavalli_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fchristian_mangiacavalli_unil_ch%2FDocuments%2Fproj_mangiacavalli_christian.zip&parent=%2Fpersonal%2Fchristian_mangiacavalli_unil_ch%2FDocuments&share=cQp57KjQRLPWQr8w2_Vnd14cEgUDNtpMBPqhdBrXraansWvC7g)
+
+Ce dossier comprend le *GeoPackage*, le projet QGIS, ainsi que les fichiers complémentaires permettant de reproduire la chaîne de prétraitement et l'analyse.
 
 ## 6. Utilisation de l’IA
 
